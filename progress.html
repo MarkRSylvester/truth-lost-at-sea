@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progress | TRUTH Lost at Sea</title>
+  <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="nav-logo">TRUTH</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="about.html">The Artist</a></li>
+        <li><a href="sculpture.html">The Sculpture</a></li>
+        <li><a href="journey.html">The Journey</a></li>
+        <li><a href="progress.html" class="active">Progress</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" style="min-height: 50vh;">
+    <div class="container">
+      <p class="label fade-in">Construction Phases</p>
+      <h1 class="fade-in" style="font-size: clamp(2.5rem, 6vw, 5rem);">Progress</h1>
+      <p class="fade-in">Tracking the build from engineering specs to open water. Real updates. No renders.</p>
+    </div>
+  </section>
+
+  <!-- Construction Phases -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="label">Build Status</p>
+        <h2>Construction Phases</h2>
+      </div>
+
+      <div class="phase fade-in">
+        <div><div class="phase-num done">1</div></div>
+        <div>
+          <div class="phase-title">Design and Engineering</div>
+          <div class="phase-status done">Completed</div>
+          <div class="phase-desc">Architectural plans and marine engineering specifications finalized. Structural analysis for marine environments, wind load calculations, LED lighting integration design, and platform flotation engineering.</div>
+        </div>
+      </div>
+
+      <div class="phase fade-in">
+        <div><div class="phase-num done">2</div></div>
+        <div>
+          <div class="phase-title">Material Selection</div>
+          <div class="phase-status done">Completed</div>
+          <div class="phase-desc">Marine-grade materials specified for durability and safety. Perforated aluminum sheets (marine-grade 5052), stainless steel structural supports, weather-resistant LED systems, marine-grade electrical components.</div>
+        </div>
+      </div>
+
+      <div class="phase fade-in">
+        <div><div class="phase-num active">3</div></div>
+        <div>
+          <div class="phase-title">Fabrication Planning</div>
+          <div class="phase-status active">In Progress</div>
+          <div class="phase-desc">Coordinating with specialized fabricators and marine engineers. Letter fabrication methodology, platform construction specifications, assembly sequence planning, and quality control protocols.</div>
+        </div>
+      </div>
+
+      <div class="phase fade-in">
+        <div><div class="phase-num pending">4</div></div>
+        <div>
+          <div class="phase-title">Construction</div>
+          <div class="phase-status pending">Pending Funding</div>
+          <div class="phase-desc">Building the 48-foot sculpture. Letter panel fabrication, platform construction, LED system installation, structural assembly and testing.</div>
+        </div>
+      </div>
+
+      <div class="phase fade-in">
+        <div><div class="phase-num pending">5</div></div>
+        <div>
+          <div class="phase-title">Testing and Certification</div>
+          <div class="phase-status pending">Pending</div>
+          <div class="phase-desc">Flotation testing, electrical system certification, stability assessments, Coast Guard compliance verification.</div>
+        </div>
+      </div>
+
+      <div class="phase fade-in">
+        <div><div class="phase-num pending">6</div></div>
+        <div>
+          <div class="phase-title">Deployment</div>
+          <div class="phase-status pending">Pending</div>
+          <div class="phase-desc">Transportation to Woods Hole launch site. Final assembly, rigging, system checks, and the debut performance.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studio Log -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="label-warm">Studio Log</p>
+        <h2>Recent Updates</h2>
+      </div>
+
+      <!-- HOW TO ADD A NEW ENTRY:
+           Copy the log-entry block below and paste it at the TOP of this log-feed div.
+           Update the date, title, description, and tag. Commit to GitHub. Vercel redeploys automatically. -->
+
+      <div class="log-feed">
+
+        <div class="log-entry fade-in">
+          <div class="le-date">
+            <div class="led-day">20</div>
+            <div class="led-month">Mar 2026</div>
+          </div>
+          <div class="le-body">
+            <div class="leb-title">Website Redesign Complete</div>
+            <div class="leb-text"><p>Launched the updated project website with a new design system, expanded content from the full TRUTH artworks archive, and clearer information architecture for donors and press.</p></div>
+            <div class="leb-tag">Logistics</div>
+          </div>
+        </div>
+
+        <div class="log-entry fade-in">
+          <div class="le-date">
+            <div class="led-day">15</div>
+            <div class="led-month">Mar 2026</div>
+          </div>
+          <div class="le-body">
+            <div class="leb-title">Marine Partner Confirmed</div>
+            <div class="leb-text"><p>Sand-n-Reef in Cape Cod has confirmed for the Atlantic leg. They will handle tow operations from Woods Hole through Boston Harbor and down to the Hudson River approach.</p></div>
+            <div class="leb-tag">Logistics</div>
+          </div>
+        </div>
+
+        <div class="log-entry fade-in">
+          <div class="le-date">
+            <div class="led-day">01</div>
+            <div class="led-month">Mar 2026</div>
+          </div>
+          <div class="le-body">
+            <div class="leb-title">Engineering Review Complete</div>
+            <div class="leb-text"><p>Full structural and marine engineering review is done. Weight distribution, pontoon buoyancy calculations, and LED power budget validated. Ready for fabrication the moment funding clears.</p></div>
+            <div class="leb-tag">Fabrication</div>
+          </div>
+        </div>
+
+        <div class="log-entry fade-in">
+          <div class="le-date">
+            <div class="led-day">14</div>
+            <div class="led-month">Feb 2026</div>
+          </div>
+          <div class="le-body">
+            <div class="leb-title">YouTube Episode 7: The Attention Economy</div>
+            <div class="leb-text"><p>Mark and Jonathan discuss why a physical sculpture in public space cuts through digital noise in ways that online content cannot. What it means to demand real attention in 2026.</p></div>
+            <div class="leb-tag">Fundraising</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-text">TRUTH Lost at Sea. A project by Jon Goldman. GoldmanArts Inc.</span>
+      <ul class="footer-links">
+        <li><a href="about.html">Artist</a></li>
+        <li><a href="support.html">Partner</a></li>
+        <li><a href="mailto:j@goldmanarts.com">j@goldmanarts.com</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

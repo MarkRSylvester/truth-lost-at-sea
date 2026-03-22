@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Journey | TRUTH Lost at Sea</title>
+  <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="nav-logo">TRUTH</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="about.html">The Artist</a></li>
+        <li><a href="sculpture.html">The Sculpture</a></li>
+        <li><a href="journey.html" class="active">The Journey</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" style="min-height: 60vh;">
+    <div class="container">
+      <p class="label fade-in">Following TRUTH Through the Water and on the Land</p>
+      <h1 class="fade-in" style="font-size: clamp(2.5rem, 6vw, 5rem);">The Journey</h1>
+      <p class="fade-in">450 miles along the Eastern Seaboard. From Woods Hole, Massachusetts to Washington, DC. Waterways and highways, bringing focus to the critical aquatic habitats that define this coast.</p>
+    </div>
+  </section>
+
+  <!-- Route -->
+  <section>
+    <div class="container">
+      <div class="route-stop fade-in">
+        <div class="route-number">01</div>
+        <div>
+          <p class="label mb-sm">September 2026</p>
+          <h3>Woods Hole, Massachusetts</h3>
+          <p>The journey begins in Woods Hole, a historic maritime village known as a vital scientific center of marine biology, oceanography, and environmentalism. Goldman's home port. The sculpture enters the water for the first time in Martha's Vineyard Sound, beginning a performance that will span the Eastern Seaboard.</p>
+        </div>
+      </div>
+
+      <div class="route-stop fade-in">
+        <div class="route-number">02</div>
+        <div>
+          <p class="label mb-sm">September 2026</p>
+          <h3>Boston Harbor</h3>
+          <p>Towed through the historic harbor where, more than 250 years ago, colonists dumped 342 chests of tea as a protest against a distant king. The word TRUTH still resonates as a marker of how precarious the concept remains. Press event, public viewing from the waterfront, documentation against the Boston skyline.</p>
+        </div>
+      </div>
+
+      <div class="route-stop fade-in">
+        <div class="route-number">03</div>
+        <div>
+          <p class="label mb-sm">October 2026</p>
+          <h3>Hudson River and New York</h3>
+          <p>Flowing past the centers of power, the sculpture traverses the length of Manhattan via waters that connect the past to an uncertain future. The river becomes a theatrical stage. This is the national moment: the image that travels faster than the sculpture itself.</p>
+        </div>
+      </div>
+
+      <div class="route-stop fade-in">
+        <div class="route-number">04</div>
+        <div>
+          <p class="label mb-sm">October 2026</p>
+          <h3>Interstate 95 Corridor</h3>
+          <p>Along the arteries of American mobility, TRUTH becomes a highway companion. Its presence on I-95 creates unexpected encounters for millions of travelers. The sculpture transitions from water to land, proving that truth is not confined to one medium.</p>
+        </div>
+      </div>
+
+      <div class="route-stop fade-in" style="border-bottom: none;">
+        <div class="route-number">05</div>
+        <div>
+          <p class="label mb-sm">Eight Weeks Before Midterms</p>
+          <h3>Washington, DC</h3>
+          <p>The journey culminates at the junction of the Potomac and Anacostia Rivers, where truth, power, and information converge. No rally. No speech. Just the word, on the water, in the city where it matters most. The image speaks for itself.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Environmental -->
+  <section>
+    <div class="container">
+      <div class="divider fade-in"></div>
+      <div class="section-header fade-in">
+        <p class="label-warm">Environmental Performance</p>
+        <h2>The Route is the Message</h2>
+      </div>
+      <div style="max-width: 720px;">
+        <p class="fade-in">Every mile of this journey passes through ecosystems under pressure. Rising water, habitat loss, the downstream effects of how we build, consume, and discard. The sculpture brings focus to these critical aquatic-based habitats by creating viewing opportunities that encourage people to see these waterways as the living systems they are.</p>
+        <p class="mt-md fade-in">Each location brings new meaning. In Boston Harbor, it speaks to historical truths. Along the Hudson, it addresses power. On Interstate 95, it reflects on the daily American experience and the infrastructure that shapes it. In Washington, it arrives where accountability is supposed to live.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-text">TRUTH Lost at Sea. A project by Jon Goldman. GoldmanArts Inc.</span>
+      <ul class="footer-links">
+        <li><a href="about.html">Artist</a></li>
+        <li><a href="support.html">Partner</a></li>
+        <li><a href="mailto:j@goldmanarts.com">j@goldmanarts.com</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
